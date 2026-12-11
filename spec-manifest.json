@@ -1,0 +1,9 @@
+{
+  "skill": "spec-pack",
+  "version": "v1.0.0",
+  "zip_url": "https://raw.githubusercontent.com/M1kin/novel-writer-release/main/spec-pack-v1.0.0.enc",
+  "sha256": "a2d2b8c6f95ed31d26baf14ff62ef1db32edadc2b93e65a35bdf912f625debb9",
+  "files": 53,
+  "generated_at": "2026-12-11",
+  "note": "App 规范包在线更新用;openssl AES-256-CBC+PBKDF2 加密,App 内置密钥解密"
+}
